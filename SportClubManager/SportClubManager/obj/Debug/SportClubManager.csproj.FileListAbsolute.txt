@@ -1,0 +1,10 @@
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\bin\Debug\SportClubManager.exe.config
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\bin\Debug\SportClubManager.exe
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\bin\Debug\SportClubManager.pdb
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\obj\Debug\SportClubManager.csproj.AssemblyReference.cache
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\obj\Debug\SportClubManager.Properties.Resources.resources
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\obj\Debug\SportClubManager.csproj.GenerateResource.cache
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\obj\Debug\SportClubManager.csproj.CoreCompileInputs.cache
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\obj\Debug\SportClubManager.exe
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\obj\Debug\SportClubManager.pdb
+C:\Users\grish\source\repos\SportClubManager\SportClubManager\obj\Debug\SportClubManager.exe.config
